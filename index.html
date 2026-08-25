@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLURRY - Produto</title>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar: links à esquerda, nome da empresa à direita -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <button class="navbar-toggler order-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand order-2 order-md-3 fw-bold" href="#">BLURRY</a>
+            <div class="collapse navbar-collapse order-3 order-md-1" id="navbarMenu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#produto">Produto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Área principal: informações à esquerda, imagem à direita -->
+    <section id="produto" class="container mt-5 mb-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <span class="badge bg-success mb-2">Em estoque</span>
+                <h1>CAMISETA GUADALUPE (PRETO)</h1>
+                <p class="fs-3 text-primary fw-semibold mt-3 mb-3">R$ 139,90</p>
+                <p class="text-muted mb-4">
+                    Camiseta com modelagem regular, confeccionada em malha 100% algodão, com gramatura de 240g/m².
+                    Peça de edição limitada, feita para durar e para chamar atenção.
+                </p>
+                <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal"
+                    data-bs-target="#modalCompra">
+                    Comprar
+                </button>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="https://madenlatados.com.br/cdn/shop/files/MG_9694copiar.png?v=1781203683&width=713"
+                    alt="Imagem do produto" class="img-fluid rounded shadow">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de características: 2 colunas em tablets, 3 em desktop, 1 no mobile -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Características</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Algodão Premium</h5>
+                            <p class="card-text">Tecido 100% algodão penteado, macio e resistente à lavagem.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Bordado Exclusivo</h5>
+                            <p class="card-text">Estampa bordada à mão, com acabamento que não desbota nem racha.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mx-auto">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">Edição Limitada</h5>
+                            <p class="card-text">Lote reduzido de produção — quando esgotar, não volta ao estoque.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de compra -->
+    <div class="modal fade" id="modalCompra" tabindex="-1" aria-labelledby="modalCompraLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalCompraLabel">Confirmar compra</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Você está prestes a comprar:</p>
+                    <h4>CAMISETA GUADALUPE (PRETO)</h4>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Confirmar compra</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé em duas colunas -->
+    <footer id="contato" class="bg-dark text-light pt-4 pb-3 mt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5 class="mb-1">BLURRY</h5>
+                    <p class="text-secondary mb-0 small">Streetwear autoral, feito pra rua.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#inicio" class="text-light text-decoration-none me-3">Início</a>
+                    <a href="#produto" class="text-light text-decoration-none me-3">Produto</a>
+                    <a href="#contato" class="text-light text-decoration-none">Contato</a>
+                </div>
+            </div>
+            <hr class="border-secondary mt-3 mb-2">
+            <p class="text-center text-secondary small mb-0">&copy; 2026 - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
